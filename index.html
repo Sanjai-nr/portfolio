@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>N. Sanjai - Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">N. Sanjai</div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active" data-page="home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-page="about">About</a></li>
+                <li><a href="#education" class="nav-link" data-page="education">Education</a></li>
+                <li><a href="#projects" class="nav-link" data-page="projects">Projects</a></li>
+                <li><a href="#skills" class="nav-link" data-page="skills">Skills</a></li>
+                <li><a href="#contact" class="nav-link" data-page="contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <!-- Hero Section -->
+            <div class="hero-section">
+                <div class="profile-image">
+                        <img src="sanjai.jpg" alt="Profile Photo">
+                </div>
+                <div class="hero-text">
+                    <h1>Hi, I'm <span class="highlight">N. Sanjai</span></h1>
+                    <p class="title">A passionate <strong>Software Engineer</strong></p>
+                    <p class="description">
+                        I am a passionate software engineer specializing in building high-quality, scalable applications. 
+                        I have a strong foundation in both front-end and back-end development, with a focus on creating 
+                        efficient and user-friendly solutions. Let's build something great!
+                    </p>
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/sajai05?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-link" ><i class="fab fa-linkedin"></i></a>
+                        <a href="https://github.com/Sanjai-nr" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="https:sanjainehru2005@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+                        <a href="https://wa.me/+917397010697" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div> 
+            </div>
+        </section>
+
+        <!-- About Page -->
+        <section id="about" class="page">
+            <div class="page-header">
+                <h1 class="page-title">About Me</h1>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-description">
+                        I am a passionate and dedicated software engineer with a strong foundation in both front-end and back-end development. 
+                        My journey in technology began with a curiosity to understand how things work, which has evolved into a passion 
+                        for creating innovative solutions that solve real-world problems.
+                    </p>
+                    <p class="about-description">
+                        I believe in writing clean, maintainable code and following best practices to ensure scalability and efficiency. 
+                        My approach combines technical expertise with creative problem-solving, allowing me to deliver solutions that 
+                        not only meet requirements but exceed expectations.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fas fa-code"></i>
+                            <span>Clean Code Advocate</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-lightbulb"></i>
+                            <span>Problem Solver</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-users"></i>
+                            <span>Team Player</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fas fa-file"></i>
+                            <a href="#resume" class="resume-link">View Resume</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Page -->
+        <section id="education" class="page">
+            <div class="page-header">
+                <h1 class="page-title">Education</h1>
+            </div>
+            <div class="education-container">
+                <div class="education-item">
+                    <div class="education-header">
+                        <h3>Bachelor of Technology in Information Technology (B-Tech IT)</h3>
+                        <span class="institution">Mahendra Engineering College, Mallasamudhiram, Namakkal</span>
+                        <span class="duration">Sep 2023 – May 2027</span>
+                    </div>
+                </div>
+                <div class="education-item">
+                    <div class="education-header">
+                        <h3>Senior Secondary (Class 12)</h3>
+                        <span class="institution">Government Higher Secondary School, Poolambadi</span>
+                        <span class="duration">Passed: 2023</span>
+                    </div>
+                    <div class="education-details">
+                        <span class="detail-item">Percentage: 75%</span>
+                    </div>
+                </div>
+                <div class="education-item">
+                    <div class="education-header">
+                        <h3>Secondary (Class 10)</h3>
+                        <span class="institution">Ragavendhira Higher Secondary Matriculation School, Veeraganur</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Resume Page -->
+        <section id="resume" class="page">
+            <div class="page-header">
+                <h1 class="page-title">My Resume</h1>
+            </div>
+            <div class="resume-viewer">
+                <iframe src="sanjairesume.pdf" width="100%" height="600px" style="border:none;"></iframe>
+            </div>
+        </section>
+
+        <!-- Projects Page -->
+        <section id="projects" class="page">
+            <div class="page-header">
+                <h1 class="page-title">My Projects</h1>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Voice to Text</h3>
+                    <p>A web-based application that converts spoken language into text in real-time. Built with a minimalist approach using HTML and CSS for the UI and a small amount of JavaScript to handle the Web Speech API.</p>
+                    <a href="https://github.com/Sanjai-nr/Text-to-speech" class="project-link" target="_blank">View Project</a>
+                </div>
+                <div class="project-card">
+                    <h3>Jarvis Voice Agent</h3>
+                    <p>A desktop voice assistant similar to Jarvis from Iron Man. This project was developed in Python and leverages the LiveKit Tool for real-time communication and voice processing. It can perform various tasks based on voice commands.</p>
+                    <a href="#" class="project-link">View Project</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Page -->
+        <section id="skills" class="page">
+            <div class="page-header">
+                <h1 class="page-title">Technical Skills</h1>
+            </div>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3>Programming Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Web Technologies</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">HTML</span>
+                        <span class="skill-tag">CSS</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Platforms</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">GitHub</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Foundational Knowledge</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Basics of Computer Science</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Page -->
+        <section id="contact" class="page">
+            <div class="page-header">
+                <h1 class="page-title">Let's Connect</h1>
+            </div>
+            <p class="contact-intro">
+                I am actively seeking new opportunities and challenges. If you are interested in collaborating 
+                or have any questions, feel free to reach out using the form below.
+            </p>
+            
+            <div class="contact-form-container">
+                <form class="contact-form" action="mailto:sanjainehru2005@gmail.com" method="post" enctype="text/plain">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+                
+                <div class="direct-contact-info">
+                    <h3>Direct Contact</h3>
+                    <p><i class="fas fa-envelope"></i> <a href="https:sanjainehru2005@gmail.com">sanjainehru2005@gmail.com</a></p>
+                    <p><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/sajai05?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">LinkedIn Profile</a></p>
+                    <p><i class="fab fa-github"></i> <a href="https://github.com/Sanjai-nr">GitHub Profile</a></p>
+                    <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/+917397010697">WhatsApp</a></p>
+                </div>
+            </div>
+            
+            <div class="contact-alternative">
+                <span>or connect on</span>
+                <a href="https://www.linkedin.com/in/sajai05?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-link"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/Sanjai-nr" class="social-link"><i class="fab fa-github"></i></a>
+                <a href="https://wa.me/+917397010697" class="social-link"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2024 N. Sanjai. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+<script>
+// Highlight active nav link on scroll
+const sections = document.querySelectorAll('section');
+const navLinks = document.querySelectorAll('.nav-link');
+window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(section => {
+        const sectionTop = section.offsetTop - 80;
+        if (pageYOffset >= sectionTop) {
+            current = section.getAttribute('id');
+        }
+    });
+    navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href').includes(current)) {
+            link.classList.add('active');
+        }
+    });
+});
+</script>
+</body>
+</html>
+
